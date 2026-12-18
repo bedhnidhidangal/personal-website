@@ -171,3 +171,20 @@ header .wrap{gap:14px}
 .logo{flex:none}
 nav{min-width:0}
 @media(max-width:780px){nav{gap:16px;padding-right:2px}}
+
+/* ---- Responsive and speed polish ---- */
+picture{display:contents}
+img,video{max-width:100%}
+.photo.empty{display:none}
+.shots .photo{margin:0}
+.photo img{height:100%}
+.thumbs .photo img{aspect-ratio:1}
+.vidbox video,.vcard video{aspect-ratio:9/16;max-height:72vh}
+.hero h1{word-break:normal;overflow-wrap:anywhere}
+@media(max-width:900px){.stats{gap:12px}.proj3{gap:24px}}
+@media(max-width:600px){
+header .wrap{height:auto;flex-wrap:wrap;padding-top:10px;padding-bottom:6px;row-gap:4px}
+nav{width:100%;justify-content:space-between;gap:12px;overflow-x:auto}
+nav a{white-space:nowrap}
+.thumbs{gap:8px}
+}
